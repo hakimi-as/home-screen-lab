@@ -12,6 +12,8 @@ The creatures are my own designs: Pyrodrake, Nyxclaw, Zenithrix, Verdanix, Rexar
 
 The scene is alive too. The sky follows the real time of day and the real local weather (from Open-Meteo, using a rough location rounded to about 1 km), the pet sleeps at night, and there is a party on the last workday of each week. It celebrates Malaysian festivals like Chinese New Year, Hari Raya, Merdeka, Malaysia Day and Deepavali, and every night Claude writes a one line diary entry from the pet's point of view.
 
+The latest version makes the pet bigger in every size, gives the sky layers of clouds and rolling hills, shows the weather (rain, storms, fog) right in the scene, adds meters for the pet's needs, gives each activity its own room, and lets the pet do little idle things when you leave it alone.
+
 It is also tied to my internship. The pet earns coins and XP for every finished workday until 5 Feb 2027 and graduates on the last day, and a daily Gestura streak check-in keeps it happy.
 
 ## How it works
