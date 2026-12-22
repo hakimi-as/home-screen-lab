@@ -1,0 +1,26 @@
+{
+ "skill": "94bc71aa.65efc8be",
+ "harness": "1.1",
+ "name": "Daily Loot",
+ "prompt": "WidgetVerse world: Daily Loot. One free mysterious chest per local day with original funny collectible items in 4 rarities (60/27/10/3), duplicates become shards, 7-day streak guarantees rare or better, forge missing items with shards, collection and history.",
+ "look": {
+  "level": 4,
+  "style": "Rarity card",
+  "idea": "Today's chest and what it gave",
+  "hero": "the chest, then the item tile in its rarity color",
+  "archetype": "picture",
+  "palette": "deep night violet with gold accent and four rarity colors",
+  "type": "rounded"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}

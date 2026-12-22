@@ -1,0 +1,26 @@
+{
+ "skill": "94bc71aa.6410fc90",
+ "harness": "1.1",
+ "name": "WidgetVerse",
+ "prompt": "WidgetVerse: nine silly worlds in one widget (Corporate Survival, God of Nowhere, Daily Loot, Earth's Last Defence, Do Not Open, Space Idiots, Kingdom of Bad Decisions, The Bunker, Haunted Phone). Tap the picture to switch world. Shared Verse coins. No penalties for absence.",
+ "look": {
+  "level": 4,
+  "style": "Pixel worlds",
+  "idea": "One silly world at a glance with its action",
+  "hero": "the world's big value",
+  "archetype": "picture",
+  "palette": "dark frames, one accent per world",
+  "type": "rounded"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}

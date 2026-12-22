@@ -1,0 +1,26 @@
+{
+ "skill": "c088a724.a447b2e9",
+ "harness": "1.1",
+ "name": "Step Adventure",
+ "prompt": "make widget like the pet widget: Step Adventure fitness RPG widget where steps become distance along a fantasy route with landmarks",
+ "look": {
+  "level": 4,
+  "style": "Trail Scene",
+  "idea": "How far your adventurer has walked and what is next",
+  "hero": "pixel-art landscape with the adventurer on a trail toward the next landmark",
+  "archetype": "picture",
+  "palette": "full-bleed pixel scene: sky blue, meadow green, forest, cape red, gold; time-of-day sky",
+  "type": "rounded"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 240
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "skill": "c088a724.363ca15b",
+ "harness": "1.1",
+ "name": "Pocket World",
+ "prompt": "make widget like the pet widget: Pocket World pixel island farm widget with crops that grow in real time, plant water harvest, wood, daily seeds",
+ "look": {
+  "level": 4,
+  "style": "Floating Island",
+  "idea": "Which crops are ready on your floating island",
+  "hero": "full-bleed pixel island scene with cottage, windmill, waterfall and iso crop plots",
+  "archetype": "picture",
+  "palette": "pink and lilac sunset sky, grass green island, brown soil, red roof",
+  "type": "rounded"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 720
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "skill": "a2283bac.844ac634",
+ "harness": "1.1",
+ "name": "Internship Workdays",
+ "prompt": "Widget counting the working days left until my internship ends on 5 Feb 2027, excluding weekends and Kuala Lumpur public holidays. Rebuilt as a boarding-pass ticket in midnight blue, ice blue and amber, with notches, perforated dividers and a weekly progress barcode, for all Home Screen sizes, Lock Screen, light, dark and tinted.",
+ "look": {
+  "level": 3,
+  "style": "Boarding pass",
+  "idea": "Workdays left on a boarding-pass ticket",
+  "hero": "workdays left",
+  "archetype": "number",
+  "palette": "midnight blue, ice blue, amber",
+  "type": "default"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
